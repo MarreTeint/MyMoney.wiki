@@ -1,0 +1,9 @@
+- Voir son solde compte courant
+- Voir son épargne
+- Pointer ses opérations
+- Multi plateforme (pc/android/ios(?))
+- Notification entrée/sortie d'argent détectée
+- Créer un budget
+- Déclarer une opération avant qu'elle se réalise et faire automatiquement l'association avec le compte
+- pouvoir fonctionner sans compte déclaré
+- Fonctionner uniquement localement avec des possibilités d'exports de data
