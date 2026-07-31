@@ -6,5 +6,6 @@ Je n'ai pas forcément envie de dev avec react et j'avais envie de m'essayer a r
 
 # Interface Appli/Banque
 
-Contrainte -> Nécéssite de gratuité (je ne suis pas Jeff Bezos)
+**Contrainte -> Nécéssite de gratuité (je ne suis pas Jeff Bezos)**
+
 [Voir ici](https://www.openbankingtracker.com/guides/free-open-banking-apis) mais Enable Banking semble être le meilleur choix dans mon cas. Cependant à voir les limites réelles du produit
