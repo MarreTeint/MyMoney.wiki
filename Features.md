@@ -10,7 +10,7 @@
 - pouvoir fonctionner sans compte déclaré
 - Fonctionner **uniquement** localement
 - Uniquement single appareil - contrainte de la phase
-- export/import de data
+- export/import de data sous forme de fichier
 
 # Phase B
 🎯 Objectif: scalling horizontal utilisateur -> permettre à l'utilisateur de pouvoir utiliser l'app avec ses données indépendament du matériel utilisé
