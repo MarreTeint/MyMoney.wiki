@@ -2,6 +2,7 @@
 🎯 Objectif: avoir une V1 propre, simple et prête
 - Voir son épargne variable (PEA/Crypto/...)
   - ETF: Voir la répartition par entreprise et par pays/région
+  - Mettre des flags dans le cas ou deux ETF se recoupent (1 seule entreprise contenues dans 2 ETF)
 - Multi plateforme (pc/android/ios(?))
 - pouvoir fonctionner sans compte déclaré
 - Fonctionner uniquement localement
