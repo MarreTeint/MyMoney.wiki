@@ -1,4 +1,4 @@
-# Phase A :
+# Phase A
 🎯 Objectif: avoir une V1 propre, simple et prête
 - Voir son épargne variable (PEA/Crypto/...)
   - ETF: Voir la répartition par entreprise et par pays/région
@@ -8,17 +8,17 @@
 - Uniquement single appareil
 - export/import de data
 
-# Phase B :
+# Phase B
 🎯 Objectif: scalling horizontal utilisateur -> permettre à l'utilisateur de pouvoir utiliser l'app avec ses données indépendament du matériel utilisé
 - Multi appareil pour un seul user
 
-# Phase C :
+# Phase C
 🎯 Objectif: début interfaçage avec les banques
 - Connexion avec enable banking
 - Voir son solde compte courant
 - Voir son épargne stable (Livrets/...)
 
-# Phase D :
+# Phase D
 🎯 Objectif: mettre en place des features pratiques à la suite de l'interfacage avec les banques
 - Pointer ses opérations
 - Notification entrée/sortie d'argent détectée
