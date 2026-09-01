@@ -24,8 +24,8 @@
 
 # Phase D
 🎯 Objectif: mettre en place des features pratiques à la suite de l'interfacage avec les banques
-- Pointer ses opérations
+- Pointer ses opérations et les catégoriser
 - Notification entrée/sortie d'argent détectée
-- Créer un budget
+- Créer un budget de dépense
 - Déclarer une opération avant qu'elle se réalise et faire automatiquement l'association avec le compte
 
