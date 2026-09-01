@@ -7,6 +7,8 @@ Je n'ai pas forcément envie de dev avec react et j'avais envie de m'essayer a r
 01/09 : J'aimerai bien faire du synch entre les différents appareils, probablement en utilisant ![Syncthing](https://syncthing.net/)
 sujet encore à approfondir mais cela est en P2P, voir si ca ne pose pas de problemes de conflits, le dev devra prendre aussi encompte le fait qu'il y a plusieurs utilisateurs
 
+Les retours sur tauri sur mobile sont assez uninaniment mauvais, switch vers flutter a envisager ?
+
 # Interface Appli/Banque
 
 **Contrainte -> Nécéssite de gratuité (je ne suis pas Jeff Bezos)**
