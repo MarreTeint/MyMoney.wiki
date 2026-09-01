@@ -8,7 +8,7 @@
   - android
   - ios incertain, dépend de la possibilité de compiler sans mac de mon côté
 - pouvoir fonctionner sans compte déclaré
-- Fonctionner uniquement localement
+- Fonctionner **uniquement** localement
 - Uniquement single appareil
 - export/import de data
 
