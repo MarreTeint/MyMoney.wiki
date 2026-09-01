@@ -13,4 +13,4 @@ sujet encore à approfondir mais cela est en P2P, voir si ca ne pose pas de prob
 
 [Voir ici](https://www.openbankingtracker.com/guides/free-open-banking-apis) mais Enable Banking semble être le meilleur choix dans mon cas. Cependant à voir les limites réelles du produit
 
-01/09 : probablement a déprécier si ce n'est pas réalisé dans un 2nd temps
+01/09 : a réliser dans un second temps, probablement chez enable banking (déjà avoir un truc stable)
